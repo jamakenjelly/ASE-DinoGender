@@ -1,0 +1,6 @@
+{
+  "FullName": "DinoGender",
+  "Description": "/cg swaps the gender of the tamed dino you are looking at (male to female and back). Own tribe only; admins can change any tamed dino. Refused while pregnant or mating.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}
